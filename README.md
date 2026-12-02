@@ -4,6 +4,11 @@ An exercise in C structs and dynamic allocation. `my_params_to_array` packs comm
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Packing command-line input into a C struct.
+- Dynamic allocation and copying of strings and argument arrays.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. Include `info_param_struct.h` and call `my_params_to_array(argc, argv)` from your own `main`. The exercise uses `concat_params` and `my_strdup` from the bundled library.
